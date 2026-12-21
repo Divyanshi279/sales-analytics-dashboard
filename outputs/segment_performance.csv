@@ -1,0 +1,4 @@
+customer_segment,orders,customers,revenue,profit_margin_pct,avg_order_value
+SMB,2517,1131,34275230.67,33.49,13617.49
+Consumer,7632,3379,34247804.22,33.46,4487.4
+Corporate,2351,1044,31026698.14,33.35,13197.23
