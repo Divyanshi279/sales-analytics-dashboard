@@ -1,0 +1,5 @@
+channel,orders,revenue,profit_margin_pct,avg_order_value
+Online,6468,49994037.05,33.75,7729.44
+Retail Store,4120,33934088.46,33.21,8236.43
+Wholesale,1811,14895508.31,32.92,8225.02
+Unknown,101,726099.21,32.77,7189.1

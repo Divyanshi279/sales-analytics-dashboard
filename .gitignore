@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+data/*.db
+outputs/clean_sales.csv
+.DS_Store
